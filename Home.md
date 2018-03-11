@@ -7,4 +7,9 @@
  letter-spacing: 1.5px;
  line-height: 1.75;`
 
+## Size
+h1 32px
+h2 30px
+h3-h5 20px
+
 
